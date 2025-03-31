@@ -1,7 +1,10 @@
-By running the following command to run the program in a command line: 
+As development of this project persists, an internal debug mode has been implemented in the project. This mode is used to serve to locate issues as well as speed up some processes such as timers.
 
-python3 main.py debug controller  
+To access the debug mode, enter the argument `debug` after the shell script or main.py.
 
-First a line saying "Debug Mode Activated" is printed to the console.
+"`Debug Mode Activated`" will be displayed on the terminal to show a successful activation.
 
-Debug mode allows the extra debugging messages to be printed to the terminal, for example each key the user presses will be printed to the screen, as well as the button functions. Debug mode also greatly shortens the countdown screen's timer to just 3 seconds, so that you can more quickly see the game play screen.  
+Here is a list of useful arguments to use in debug mode:
+
+* `controller`
+Displays which keys are pressed, as well as shorten the timer between countdown and gameplay to 3 seconds so that you can more quickly see the game play screen.
