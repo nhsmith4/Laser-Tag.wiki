@@ -7,4 +7,4 @@ To access the debug mode, enter the argument `debug` after the shell script or m
 Here is a list of useful arguments to use in debug mode:
 
 * `controller`
-Displays which keys are pressed, as well as shorten the timer between countdown and gameplay to 3 seconds so that you can more quickly see the game play screen.
+Displays which keys are pressed, as well as shorten the timer between countdown and gameplay to 3 seconds so that you can more quickly see the game play screen. The game play screen is also shortened to 25 seconds vs. the full 6:00.
